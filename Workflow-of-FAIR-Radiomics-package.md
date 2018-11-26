@@ -1,1 +1,1 @@
-![](file:///C:/Users/zhenwei.shi/Documents/Publication_ZW/FAIR-Radiomics/FAIRR_workflow.pdf)
+![FAIR-Radiomics Workflow]([FAIRR_workflow.pdf](https://github.com/RWTH-EBC/AixLib/files/2617624/FAIRR_workflow.pdf))
